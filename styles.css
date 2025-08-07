@@ -1,0 +1,103 @@
+
+.hidden { display: none !important; }
+
+/* reset & base */
+* { box-sizing: border-box; margin:0; padding:0; }
+body {
+  font-family: 'Arial', sans-serif;
+  background:#f0f3f5;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+}
+.container {
+  height: 600px;
+  width:90%;
+  max-width:1000px;
+  background:white;
+  display:flex;
+  border-radius:10px;
+  overflow:hidden;
+}
+
+/* LEFT side */
+.card-area {
+  flex:1;
+  background:linear-gradient(135deg, #4e1c91, #2f026e);
+  position:relative;
+  padding:2rem;
+}
+.card {
+  border-radius:10px;
+  color:white;
+  position:absolute;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+.front {
+  width:300px; height:180px;
+  padding:1.5rem;
+  top:40px; left:40px;
+  background:linear-gradient(135deg,#845ef7,#ff6b6b);
+}
+.back {
+  width:300px; height:180px;
+  top:200px; left:80px;
+  background:#d3d3d3; color:#333;
+}
+.card-circle { width:40px; height:40px; background:white; border-radius:50%; }
+.card-chip   { width:50px; height:30px; background:rgba(255,255,255,0.7); margin-top:10px; border-radius:4px; }
+.card-number{ margin-top:1rem; letter-spacing:2px; font-size:1.3rem; }
+.card-name, .card-expiry { position:absolute; bottom:1.2rem; font-size:0.9rem; }
+.card-name { left:1.5rem; } .card-expiry { right:1.5rem; }
+
+/* back side */
+.magnetic-strip { width:100%; height:40px; background:black; margin-top:10px; }
+.cvc-box        { background:#eee; width:80px; height:30px; margin:1rem auto; text-align:center; line-height:30px; }
+
+/* RIGHT side */
+.form-area { flex:1; padding:2rem; }
+.field     { margin-bottom:1.2rem; }
+.field label { display:block; font-size:0.8rem; margin-bottom:0.3rem; color:#333; }
+.field input {
+  width:100%; padding:0.6rem;
+  border:1px solid #ccc; border-radius:5px;
+  font-size:1rem;
+}
+.field input:focus { outline:none; border-color:#845ef7; }
+.field-group { display:flex; gap:1rem; }
+.small        { flex:1; }
+.small-inputs { display:flex; gap:0.5rem; }
+.small-inputs input { flex:1; text-align:center; }
+.error {
+  color:#e63946; font-size:0.75rem;
+  height:1rem; display:block; margin-top:0.3rem;
+}
+.btn {
+  width:100%; padding:0.8rem;
+  background:#2f026e; color:white;
+  border:none; border-radius:5px;
+  font-size:1rem; cursor:pointer;
+}
+.btn:hover { background:#4e1c91; }
+
+/* thank-you panel */
+#thank-you {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 2rem;
+  text-align: center;
+}
+.thank-icon { margin-bottom: 1.5rem; }
+#thank-you h2 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #2f026e;
+}
+#thank-you p {
+  margin-bottom: 2rem;
+  color: #555;
+}
